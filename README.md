@@ -6,8 +6,10 @@ what each outlet claims against the others. Successor to
 for feeds only, near-zero cost, and an analysis step that runs as a
 scheduled Claude Code Routine.
 
-Start with `docs/ARCHITECTURE.md`, then `docs/WORKFLOW.md` and
-`docs/PLAN.md`.
+Start with [Architecture](docs/ARCHITECTURE.md), then [Workflow](docs/WORKFLOW.md) and
+[Plan](docs/PLAN.md).
+
+For the published records, see the [data repository](https://github.com/diegoami/newscollection2027-data#readme).
 
 ## Development
 

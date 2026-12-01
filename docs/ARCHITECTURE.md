@@ -21,7 +21,7 @@ subscription rather than through metered API calls.
    per-cluster JSON files. SQLite is a rebuildable cache, never stored.
    The data root is a checkout of the separate repository
    `newscollection2027-data`; object storage replaces it later (see
-   `docs/STORAGE.md`). The code only sees a directory.
+   [Storage](STORAGE.md)). The code only sees a directory.
 4. **Nothing unattributed reaches the page.** Every claim and every
    discrepancy carries the outlet, the item id and the verbatim sentence it
    came from. The validator rejects anything else.
@@ -202,7 +202,7 @@ across runs; membership changes bump `version` and re-queue the cluster.
 deciding.** That was not the original plan -- the thresholds were meant
 to be tuned into a decision rule -- but 174 labelled pairs and a
 six-model comparison showed cosine cannot separate "same story" from
-"same topic" at any threshold or any model size (docs/CLUSTERING.md).
+"same topic" at any threshold or any model size ([Clustering](CLUSTERING.md)).
 So `tau_high` is 1.00: nothing links on a judgement about similarity,
 only on identical text. `tau_low` is not a tuned threshold either. It
 is the minimum score worth spending an LLM call on -- a budget dial
@@ -225,7 +225,7 @@ The judge is a file contract, like the analysis step:
 `cluster_items`. `nc cluster` still calls no LLM -- it reads files the
 LLM step already wrote. Both backends (`claude_code` in the nightly
 Routine, `api` for backfills and evals) write the same files and the
-rest of the system never knows which ran. See docs/CLUSTERING.md, "The
+rest of the system never knows which ran. See [Clustering](CLUSTERING.md), "The
 judge".
 
 ## Site
